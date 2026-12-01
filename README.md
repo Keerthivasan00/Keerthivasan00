@@ -20,20 +20,20 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-🔭 **Building** full stack web apps & scalable backends  
-🚀 **Leading** a freelancing team, **Hexaweb Technologies**  
-🐳 **Learning** DevOps: Docker, Kubernetes, CI/CD, AWS  
-⚡ **Ask me about** Node.js, NestJS, Express, MongoDB, REST APIs
-
+<td width="40%" align="center" valign="middle">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="coding" />
 </td>
-<td width="50%" valign="top">
+<td width="60%" valign="top">
 
-✅ **Learned** Java, Spring Boot, MERN, NestJS, Express  
-🎨 **Love** clean code & pixel-perfect, responsive UIs  
-😎 **Portfolio** → [keerthivasan-portfolio](https://keerthivasan-portfolio-tau.vercel.app/)  
-📫 **Mail** → keerthivasan6380502@gmail.com
+<table>
+<tr><td>🔭 <b>Building</b></td><td><img src="https://img.shields.io/badge/Full%20Stack%20Apps-7b2ff7?style=flat-square" /> <img src="https://img.shields.io/badge/Scalable%20Backends-00bfff?style=flat-square" /></td></tr>
+<tr><td>🚀 <b>Leading</b></td><td><img src="https://img.shields.io/badge/Hexaweb%20Technologies-ff6f00?style=flat-square&logo=rocket&logoColor=white" /></td></tr>
+<tr><td>✅ <b>Learned</b></td><td><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/MERN-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /></td></tr>
+<tr><td>🐳 <b>Learning</b></td><td><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" /> <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" /> <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" /></td></tr>
+<tr><td>⚡ <b>Ask me</b></td><td>Node.js · NestJS · MongoDB · REST APIs</td></tr>
+<tr><td>🎨 <b>Love</b></td><td>Clean code & pixel-perfect UIs</td></tr>
+<tr><td>📫 <b>Reach</b></td><td><a href="https://keerthivasan-portfolio-tau.vercel.app/">Portfolio</a> · keerthivasan6380502@gmail.com</td></tr>
+</table>
 
 </td>
 </tr>
